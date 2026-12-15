@@ -6,7 +6,7 @@ A build of Flix Vision Clean that adds modern streaming features and removes mal
 This is built from Flix Vision Clean 4.2.0 which you can find at the link above. I'll do my best to keep this updated in line with Flix Vision Clean
 
 ## What's New?
-### 4.2.0_mod
+### 4.2.0_mod_1.apk
 - Added creation of separate user profiles
 - Added "Kids Movies" and "Kids Series" to default categories
 - Bandwidth sharing is now toggled off by default
