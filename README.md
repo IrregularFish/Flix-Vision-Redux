@@ -2,7 +2,7 @@
 A build of Flix Vision Clean that adds modern streaming features and removes malicious tracking code.
 
 ## Original Build
-[Flix Vision Clean by buildbox studio](https://github.com/buildboxstudio/Flixvision-Malware-Free/releases/&ved=2ahUKEwiUxa_k1NWYAxXFGoAAHcXRMYYQy_kOeggIAggCCBAQAA&opi=89978449&cd&psig=AOvVaw0syGuZWyNYvtiCwIobMBKA&ust=1797432713364000&cshid=1797346373951)
+[Flix Vision Clean by buildbox studio](https://github.com/buildboxstudio/Flixvision-Malware-Free/releases)
 This is built from Flix Vision Clean 4.2.0 which you can find at the link above. I'll do my best to keep this updated in line with Flix Vision Clean
 
 ## What's New?
