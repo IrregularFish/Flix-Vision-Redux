@@ -1,5 +1,7 @@
 # Flix Vision Redux
 A build of Flix Vision Clean that adds modern streaming features and removes malicious tracking code.
+### Help Support this project
+[Buy Me a Coffee☕](https://buymeacoffee.com/IrregularFish)
 
 ## Original Build
 [Flix Vision Clean by buildbox studio](https://github.com/buildboxstudio/Flixvision-Malware-Free/releases)
